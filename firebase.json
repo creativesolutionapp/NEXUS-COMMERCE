@@ -1,0 +1,39 @@
+{
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "nexus-commerce-4fb7c",
+          "appId": "1:948392014743:android:3abe59f749b9bb48eccad2",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "nexus-commerce-4fb7c",
+          "configurations": {
+            "android": "1:948392014743:android:3abe59f749b9bb48eccad2",
+            "ios": "1:948392014743:ios:199151c0b4a3b67eeccad2",
+            "macos": "1:948392014743:ios:199151c0b4a3b67eeccad2",
+            "web": "1:948392014743:web:d826464074ce224deccad2",
+            "windows": "1:948392014743:web:71b6f1cd2a535c8aeccad2"
+          }
+        }
+      }
+    }
+  }
+}
